@@ -26,56 +26,99 @@
 </div></header>
 <main id="main">
 <h1 class="sr">우간다 한인교회</h1>
-<dialog id="christmas-popup" aria-labelledby="christmas-popup-title">
+
+<dialog id="xmas" aria-labelledby="xmas-title">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&display=swap">
 <style>
-#christmas-popup{border:0;padding:0;width:min(92vw,440px);max-width:440px;border-radius:6px;background:#fdfaf2;color:#22312b;box-shadow:0 30px 90px rgba(5,20,15,.45);overflow:hidden}
-#christmas-popup::backdrop{background:rgba(8,24,19,.68);backdrop-filter:blur(3px)}
-#christmas-popup .card{position:relative;margin:12px;border:1px solid #c6a15b;outline:1px solid rgba(198,161,91,.45);outline-offset:5px;padding:34px 30px 30px;text-align:center;background:radial-gradient(circle at 15% 10%,rgba(198,161,91,.14),transparent 28%),radial-gradient(circle at 85% 90%,rgba(23,63,53,.10),transparent 30%),#fdfaf2;overflow:hidden}
-#christmas-popup .snow{position:absolute;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(circle,#d8bd82 1.2px,transparent 1.3px),radial-gradient(circle,#b9c9bf 1px,transparent 1.1px);background-size:72px 72px,110px 110px;background-position:8px 12px,38px 50px}
-#christmas-popup .eyebrow{position:relative;font-size:.72rem;font-weight:700;letter-spacing:.42em;text-indent:.42em;color:#a67c37}
-#christmas-popup h2{position:relative;margin:14px 0 6px;font-family:"Noto Serif KR",serif;font-size:2.15rem;font-weight:600;letter-spacing:.04em;color:#173f35}
-#christmas-popup .greeting{position:relative;margin:0;font-family:"Noto Serif KR",serif;font-size:.98rem;color:#6b6a60}
-#christmas-popup .rule{position:relative;display:flex;align-items:center;gap:12px;margin:24px 28px;color:#c6a15b}
-#christmas-popup .rule:before,#christmas-popup .rule:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#c6a15b,transparent)}
-#christmas-popup .when{position:relative}
-#christmas-popup .date{font-family:"Noto Serif KR",serif;font-size:1.28rem;font-weight:600;color:#7d2e2e;letter-spacing:.02em}
-#christmas-popup .time{margin-top:6px;font-size:1.05rem;font-weight:800;letter-spacing:.08em;color:#173f35}
-#christmas-popup .where{margin:16px 0 0;color:#66685f;font-size:.94rem;line-height:1.6}
-#christmas-popup .actions{position:relative;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
-#christmas-popup .primary{background:#173f35;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:999px}
-#christmas-popup .close{background:transparent;color:#173f35;border:1px solid rgba(23,63,53,.55);font:inherit;font-weight:700;padding:11px 18px;border-radius:999px;cursor:pointer}
-#christmas-popup .primary:hover{background:#215447}
-#christmas-popup .close:hover{background:rgba(23,63,53,.07)}
+#xmas{border:0;padding:0;background:transparent;width:min(92vw,400px);max-width:400px;max-height:94vh;overflow:visible;color:#F4ECDB}
+#xmas::backdrop{background:rgba(6,18,14,.72);backdrop-filter:blur(4px)}
+#xmas .xc{position:relative;padding:14px;border-radius:4px;background:
+ radial-gradient(120% 70% at 50% 0%,#1C4A3B 0%,#10352B 45%,#0A261E 100%);
+ box-shadow:0 2px 0 rgba(255,255,255,.04) inset,0 40px 90px rgba(0,0,0,.55);overflow:hidden;
+ animation:xin .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes xin{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+#xmas .xf{position:relative;border:1px solid rgba(201,164,92,.75);padding:6px}
+#xmas .xi{position:relative;border:1px solid rgba(201,164,92,.35);padding:26px 26px 22px;text-align:center}
+#xmas canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#xmas .xart{display:block;margin:0 auto;width:210px;height:auto;overflow:visible}
+#xmas .xstar{transform-origin:105px 34px;animation:tw 4.5s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.85}50%{opacity:1}}
+#xmas .xen{margin:6px 0 0;font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500;font-size:2.7rem;line-height:1.05;letter-spacing:.01em;
+ background:linear-gradient(100deg,#B8893B 0%,#F1DDA6 38%,#C9A45C 60%,#EBD39A 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+#xmas h2{margin:8px 0 0;font-family:"Noto Serif KR",serif;font-weight:500;font-size:1.06rem;letter-spacing:.12em;color:#F4ECDB}
+#xmas .xv{margin:14px auto 0;max-width:290px;font-family:"Noto Serif KR",serif;font-size:.8rem;line-height:1.75;color:rgba(244,236,219,.66)}
+#xmas .xv cite{display:block;margin-top:2px;font-style:normal;font-size:.72rem;letter-spacing:.08em;color:rgba(201,164,92,.85)}
+#xmas .xd{display:flex;align-items:center;gap:12px;margin:20px 10px 18px;color:#C9A45C;font-size:.7rem}
+#xmas .xd:before,#xmas .xd:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(201,164,92,.8),transparent)}
+#xmas .xl{font-size:.78rem;font-weight:600;letter-spacing:.3em;text-indent:.3em;color:#C9A45C}
+#xmas .xdate{margin-top:8px;font-family:"Noto Serif KR",serif;font-weight:600;font-size:1.5rem;color:#FBF6EA}
+#xmas .xtime{margin-top:2px;font-family:"Noto Serif KR",serif;font-size:1.15rem;color:#E6CB8E}
+#xmas .xp{margin:10px 0 0;font-size:.86rem;line-height:1.6;color:rgba(244,236,219,.72)}
+#xmas .xa{display:flex;gap:10px;justify-content:center;margin-top:22px}
+#xmas .xa a,#xmas .xa button{font:inherit;font-size:.92rem;font-weight:600;padding:11px 20px;border-radius:2px;cursor:pointer;text-decoration:none}
+#xmas .xgo{background:linear-gradient(180deg,#E3C688,#C29A50);color:#10261E;border:0}
+#xmas .xgo:hover{filter:brightness(1.07)}
+#xmas .xno{background:transparent;color:#F4ECDB;border:1px solid rgba(244,236,219,.4)}
+#xmas .xno:hover{border-color:#F4ECDB}
+#xmas .xskip{margin-top:14px;background:none;border:0;font:inherit;font-size:.78rem;color:rgba(244,236,219,.55);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#xmas .xskip:hover{color:#F4ECDB}
+#xmas .xx{position:absolute;top:22px;right:22px;width:34px;height:34px;border:0;border-radius:50%;background:transparent;color:rgba(244,236,219,.7);font-size:22px;line-height:1;cursor:pointer;z-index:2}
+#xmas .xx:hover{color:#fff;background:rgba(255,255,255,.08)}
+#xmas .xc:focus{outline:none}
+#xmas :focus-visible{outline:2px solid #E6CB8E;outline-offset:3px}
+@media (max-width:440px){#xmas .xen{font-size:2.15rem}}
+@media (max-width:380px){#xmas .xi{padding:22px 16px 18px}#xmas .xen{font-size:1.95rem}#xmas .xa a,#xmas .xa button{padding:10px 15px}}
+@media (prefers-reduced-motion:reduce){#xmas .xc,#xmas .xstar{animation:none}}
 </style>
-<div class="card">
-<div class="snow" aria-hidden="true"></div>
-<svg width="190" height="74" viewBox="0 0 190 74" aria-hidden="true" style="position:relative;display:block;margin:0 auto 8px">
-<g fill="none" stroke="#285646" stroke-width="2" stroke-linecap="round">
-<path d="M95 42C70 22 42 12 12 16"/><path d="M95 42c25-20 53-30 83-26"/>
-<path d="M78 30l-4-13M78 30L64 24M62 22l-2-13M62 22L47 18M45 17l1-12M45 17L30 15"/>
-<path d="M112 30l4-13M112 30l14-6M128 22l2-13M128 22l15-4M145 17l-1-12M145 17l15-2"/>
-<path d="M82 36l-13 3M66 27l-13 1M108 36l13 3M124 27l13 1"/>
-</g>
-<g fill="#8c3434"><circle cx="72" cy="34" r="5"/><circle cx="84" cy="42" r="4"/><circle cx="118" cy="34" r="5"/><circle cx="106" cy="42" r="4"/><circle cx="38" cy="20" r="4"/><circle cx="152" cy="20" r="4"/></g>
-<path d="M95 6l4.7 12.2L112 19.6l-9.5 8.4 2.8 12.5L95 33.6l-10.3 6.9 2.8-12.5L78 19.6l12.3-1.4Z" fill="#c6a15b"/>
-<path d="M95 44c-7 8-18 10-27 7 4 8 13 12 27 8 14 4 23 0 27-8-9 3-20 1-27-7Z" fill="#7d2e2e"/>
-<circle cx="95" cy="50" r="5" fill="#c6a15b"/>
+<div class="xc" tabindex="-1" autofocus><canvas aria-hidden="true"></canvas>
+<button class="xx" type="button" data-x aria-label="닫기">&times;</button>
+<div class="xf"><div class="xi">
+<svg class="xart" viewBox="0 0 210 92" aria-hidden="true">
+<defs><radialGradient id="xg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F6E2AE" stop-opacity=".55"/><stop offset="1" stop-color="#F6E2AE" stop-opacity="0"/></radialGradient>
+<linearGradient id="xgold" x1="0" x2="1"><stop offset="0" stop-color="#B8893B"/><stop offset=".5" stop-color="#F1DDA6"/><stop offset="1" stop-color="#C29A50"/></linearGradient></defs>
+<g class="xstar"><circle cx="105" cy="34" r="30" fill="url(#xg)"/>
+<path d="M105 4v60M75 34h60M86 15l38 38M124 15l-38 38" stroke="#E9D19A" stroke-width=".6" opacity=".55"/>
+<path d="M105 14l3.2 16.8L125 34l-16.8 3.2L105 54l-3.2-16.8L85 34l16.8-3.2Z" fill="url(#xgold)"/></g>
+<path d="M2 86c30-10 52-12 74-6 12 3 22 3 29 0 20-8 52-10 103 6" fill="none" stroke="url(#xgold)" stroke-width="1"/>
+<g fill="none" stroke="url(#xgold)" stroke-width="1" stroke-linejoin="round"><path d="M90 82V70l15-11 15 11v12"/><path d="M99 82v-7h12v7"/></g>
+<g fill="url(#xgold)"><circle cx="40" cy="70" r="1"/><circle cx="168" cy="64" r="1.2"/><circle cx="26" cy="52" r=".8"/><circle cx="186" cy="46" r=".8"/><circle cx="150" cy="22" r=".9"/><circle cx="58" cy="18" r=".9"/></g>
 </svg>
-<div class="eyebrow">MERRY CHRISTMAS</div>
-<h2 id="christmas-popup-title">성탄절 예배</h2>
-<p class="greeting">하늘에는 영광, 땅에는 평화</p>
-<div class="rule" aria-hidden="true"><span>✦</span></div>
-<div class="when">
-<div class="date">2026년 12월 25일 금요일</div>
-<div class="time">오전 11시</div>
-<p class="where">우간다 한인교회<br>캄팔라 루보와</p>
-</div>
-<div class="actions"><a class="primary" href="visit.html">오시는 길 보기</a><button class="close" type="button" id="christmas-popup-close">닫기</button></div>
-</div>
+<p class="xen" lang="en">Merry Christmas</p>
+<h2 id="xmas-title">기쁜 성탄을 축하합니다</h2>
+<p class="xv">지극히 높은 곳에서는 하나님께 영광이요<br>땅에서는 하나님이 기뻐하신 사람들 중에 평화로다<cite>누가복음 2:14</cite></p>
+<div class="xd" aria-hidden="true">✦</div>
+<div class="xl">성탄절 예배</div>
+<div class="xdate">12월 25일 금요일</div>
+<div class="xtime">오전 11시</div>
+<p class="xp">우간다 한인교회 · 캄팔라 루보와<br>가족과 이웃을 초대해 함께 오세요</p>
+<div class="xa"><a class="xgo" href="visit.html">오시는 길</a><button class="xno" type="button" data-x>닫기</button></div>
+<button class="xskip" type="button" data-skip>오늘 하루 보지 않기</button>
+</div></div></div>
 </dialog>
 <script>
-(function(){var expiry=new Date('2026-12-25T21:00:00Z');if(new Date()>=expiry)return;var d=document.getElementById('christmas-popup');if(!d||typeof d.showModal!=='function')return;d.showModal();document.getElementById('christmas-popup-close').addEventListener('click',function(){d.close()});d.addEventListener('click',function(e){var r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()});})();
+(function(){
+ if(new Date()>=new Date('2026-12-25T21:00:00Z'))return; /* 캄팔라 시간 12월 26일 0시에 자동 종료 */
+ var K='ukc-xmas-skip',today=new Date().toISOString().slice(0,10);
+ try{if(localStorage.getItem(K)===today)return}catch(e){}
+ var d=document.getElementById('xmas');if(!d||typeof d.showModal!=='function')return;
+ var raf,run=false;
+ function close(){run=false;cancelAnimationFrame(raf);d.close()}
+ d.querySelectorAll('[data-x]').forEach(function(b){b.addEventListener('click',close)});
+ d.querySelector('[data-skip]').addEventListener('click',function(){try{localStorage.setItem(K,today)}catch(e){}close()});
+ d.addEventListener('click',function(e){if(e.target===d)close()});
+ d.addEventListener('cancel',function(){run=false});
+ d.showModal();
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ var c=d.querySelector('canvas'),x=c.getContext('2d'),w,h,r=window.devicePixelRatio||1,f=[];
+ function size(){w=c.offsetWidth;h=c.offsetHeight;c.width=w*r;c.height=h*r;x.setTransform(r,0,0,r,0,0)}
+ size();for(var i=0;i<38;i++)f.push({x:Math.random()*w,y:Math.random()*h,s:.6+Math.random()*1.6,v:.15+Math.random()*.35,p:Math.random()*6});
+ run=true;(function tick(){if(!run)return;x.clearRect(0,0,w,h);
+  for(var i=0;i<f.length;i++){var o=f[i];o.y+=o.v;o.p+=.01;o.x+=Math.sin(o.p)*.15;if(o.y>h+4){o.y=-4;o.x=Math.random()*w}
+   x.globalAlpha=.25+o.s*.2;x.fillStyle='#F6EEDC';x.beginPath();x.arc(o.x,o.y,o.s,0,6.283);x.fill()}
+  raf=requestAnimationFrame(tick)})();
+})();
 </script>
+
 <section class="hero" aria-roledescription="carousel" aria-label="교회 소개 화면">
 <div class="slide is-on" data-slide aria-roledescription="slide" aria-label="1 / 3">
 <img src="assets/photos/church_exterior.jpg" alt="" data-photo class="hero-img" decoding="async">
